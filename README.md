@@ -22,6 +22,7 @@
 | `playbook/as-reviewer.md` | レビューする側のやり方（見る順番、観点、approve基準、コメント） |
 | `playbook/team-system.md` | チームの仕組み（レビュアー選出、ガイドライン運用、指標） |
 | `playbook/ai-generated-code.md` | AIが書いたコードの扱い（著者責任、AIレビューの線引き） |
+| `playbook/android-kotlin.md` | Android / Kotlinのスタイル基準と、レビューでの扱い |
 | `checklists/` | PRを出す前・レビューするときに実際に開くもの |
 | `templates/` | PR説明、レビューコメント、実験計画の型 |
 | `harness/` | CLAUDE.md / AGENTS.md の断片、AIレビュー用プロンプト、自動化候補 |

@@ -5,4 +5,6 @@
 
 | 指摘の内容 | 移し先 | 状態 | メモ |
 |---|---|---|---|
-|  |  | 候補 / 実施済み / 見送り |  |
+| import順、ワイルドカードimport禁止 | lint / formatter | 候補 | Android公式Kotlinスタイルガイド |
+| インデント、空白、行長（100文字） | formatter | 候補 | 同上 |
+| 命名ケース（PascalCase / camelCase / UPPER_SNAKE_CASE） | lint | 候補 | 意味の妥当性は人が見る |
